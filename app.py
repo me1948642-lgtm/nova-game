@@ -27,7 +27,7 @@ if "messages" not in st.session_state:
         {"role": "user", "content": "ابدأ القصة والمشهد الأول."}
     ]
     res = client.chat.completions.create(
-        model="Qwen/Qwen2.5-32B-Instruct",
+        model="Qwen/Qwen3-32B",
         messages=st.session_state.messages,
         max_tokens=800
     )
