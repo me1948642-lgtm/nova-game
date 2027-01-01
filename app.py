@@ -1,8 +1,8 @@
 import streamlit as st
 from huggingface_hub import InferenceClient
 
-st.set_page_config(page_title="مغامرات الظل", page_icon="🕵️")
-st.title("🕵️ مغامرات فريق الظل التقني")
+st.set_page_config(page_title="مغامرات الظل", page_icon="logo.png")
+st.title("🕵️ مغامرات فريق الظل التقني"
 st.caption("تطوير: المهندس محمد")
 
 api_key = st.secrets.get("HF_TOKEN", "")
